@@ -1,0 +1,48 @@
+# --- Large model weights ---
+*.pt
+*.pth
+*.onnx
+*.engine
+
+# --- Datasets & recordings ---
+recordings/
+recordings_zed/
+merged_dataset_with_neg/
+experiments/data/
+experiments/results/
+
+# --- Synthetic data ---
+*.npz
+
+# --- Python cache & build ---
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# --- Environment & IDE ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# --- Conda / venv ---
+.conda/
+env/
+venv/
+.env
+
+# --- Claude AI config (personal) ---
+.claude/
+
+# --- Temporary files ---
+*.tmp
+*.temp
+*.log
+*.h5
+*.hdf5

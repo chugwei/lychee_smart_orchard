@@ -1,0 +1,30 @@
+# 训练结果
+runs/
+results.txt
+
+# 模型权重（使用 Git LFS 追踪大文件）
+# *.pt
+# *.onnx
+# *.torchscript
+
+# 缓存
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# 环境
+venv/
+.venv/
+.env
+
+# IDE
+.idea/
+.vscode/
+
+# 数据集（大文件，不应包含在仓库中）
+dataset/
+
+# 系统
+.DS_Store
+Thumbs.db

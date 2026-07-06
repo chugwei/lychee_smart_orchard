@@ -1,0 +1,9 @@
+# 地主虫检测数据集配置
+
+# 训练/验证/测试集路径（使用时请修改为你的实际路径）
+train: ./dataset/images/train
+val: ./dataset/images/val
+test: ./dataset/images/test
+
+nc: 3  # 类别数
+names: ['adult', 'cocoon', 'pupa']
