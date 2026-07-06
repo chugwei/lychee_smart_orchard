@@ -1,7 +1,7 @@
 # Smart Orchard —— 智慧果园智能视觉项目
 
 > 基于计算机视觉与深度学习的果园智能化解决方案  
-> 涵盖 **荔枝精准计数与产量预估** 和 **地主虫（Dizhu Chong）目标检测** 两大方向
+> 涵盖 **荔枝精准计数与产量预估** 和 **蒂蛀虫（Dizhu Chong）目标检测** 两大方向
 
 ---
 
@@ -66,7 +66,7 @@
 
 ### 项目简介
 
-基于 [YOLOv5 v6.0](https://github.com/ultralytics/yolov5) 改进的蒂蛀虫（Dizhu Chong）目标检测项目，支持检测地主虫的 **成虫（adult）**、**茧（cocoon）**、**蛹（pupa）** 三个生命阶段。
+基于 [YOLOv5 v6.0](https://github.com/ultralytics/yolov5) 改进的蒂蛀虫（Dizhu Chong）目标检测项目，支持检测蒂蛀虫的 **成虫（adult）**、**茧（cocoon）**、**蛹（pupa）** 三个生命阶段。
 
 ### 主要特点
 
@@ -122,7 +122,7 @@ pip install -r requirements.txt
 # 配置路径后运行
 python src/counting/window_voting_v1.py
 
-# 地主虫检测系统
+# 蒂蛀虫检测系统
 cd ../lycheedizhuchongDetect
 pip install -r requirements.txt
 python detect.py --weights yolov5s.pt --source data/images/1.jpg
@@ -147,7 +147,7 @@ smart_orchard/
 │   ├── models/                   # 预训练权重
 │   └── README.md                 # 英文说明
 │
-├── lycheedizhuchongDetect/       # 地主虫目标检测
+├── lycheedizhuchongDetect/       # 蒂蛀虫目标检测
 │   ├── models/                   # 模型定义（含改进模块）
 │   ├── detect.py                 # 检测脚本
 │   ├── train.py / mytrain.py     # 训练脚本
